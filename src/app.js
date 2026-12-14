@@ -9,8 +9,8 @@ import qrcode from 'qrcode-generator';
  * ------------------------------------------------------------------ */
 
 const APP_ID = 'uation.github.io/qingchuan';
-const APP_VERSION = 'v1';
-const APP_SIZE_LABEL = '__SIZE__';
+const APP_VERSION = 'v1.1';
+const APP_SIZE_LABEL = '100 KB';
 const CODE_ALPHABET = '23456789ABCDEFGHJKMNPQRSTUVWXYZ';
 const CODE_LENGTH = 6;
 const CODE_RE = /^[2-9A-HJ-KM-NP-Z]{6}$/;
