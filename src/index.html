@@ -12,8 +12,7 @@
   <meta name="apple-mobile-web-app-title" content="轻传">
   <link rel="manifest" href="./manifest.json">
   <link rel="icon" type="image/svg+xml" href="./icons/favicon.svg">
-  <link rel="icon" type="image/png" sizes="32x32" href="./icons/favicon-32.png">
-  <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
+  <link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAMAAAAKE/YAAAABIFBMVEUsU//9/v8jTP8dR/+5xv+vvf/n6/89Yf9GaP/O1/9Wdf9th/+Tp//b4f96k/+FnP9hfv/Czv+fsf8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABFFDIkAAAAYHRSTlP/////////////////////////AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAeyj7HAAACA0lEQVR42u3bXU8jMQyF4cRO08xHp6X//8cuswtbpitBq4mSHu37SFxxc7AgsR0aAgAAAAAAAAAAAAAAAAAA/zdTDL0oxo5DcbnQOcazmV7o+KZW7DV0jItWsf+EjunoeqFjnlwvdIyH4HqhhYr9JfRa7E5/j25m69dD3DahY770KLYfz2lIT4h3ru2LbUvc6zQ2Lrbvz/xublpsK7GKoWWx/RArmdtd6zbUCv3esFqXQ3ensVXqU7XIedL7nU7t+hAbK2WeWrbXdUqdGg8yViF1+ynGxrTvCOkyLz5ZpuPdj6gwmdv2aFfZgeQ+l3et0EKrptynIa0Sehj19h5zkNswnV6wzPZD6Ovrldns2y6z09bghx4qpPjd9+cXXIb5lGPWenOxsHZ9WelgCH75faBlqce2j+ZaKLSPn2Nu1inzfJusZcr8ZW+jEdps3uwwJMpctuuxbP6ULmU+/7MTODzhOrW/cLy87V6rX6xxmZc6G6amLy6pzl6sZZ2nakt1b3afpHo7dRNbmbY92ud6oU997u6d217v0iUpnXljlWeXZN1a0h0vLu1nrJ3FHhbrOGb9Pb/K8WGlFPNue4PNoWvBHtdvQ3NQGwLui60zjfutExFaIdxaa6kNk5ekF/pzXNQK/TGYZ7n/nl+LHeT4mAIfVQAAAAAAAAAAAAAAAAAAQM4v/ioS57ZbtZgAAAAASUVORK5CYII=">
   <link rel="stylesheet" href="./style.css">
 </head>
 <body>
@@ -197,6 +196,14 @@
   <noscript>
     <div class="noscript">轻传需要启用 JavaScript 才能建立点对点连接。</div>
   </noscript>
+  <script type="importmap">
+    {
+      "imports": {
+        "trystero": "https://cdn.jsdelivr.net/npm/trystero@0.27.0/+esm",
+        "qrcode-generator": "https://cdn.jsdelivr.net/npm/qrcode-generator@2.0.4/+esm"
+      }
+    }
+  </script>
   <script type="module" src="./app.js"></script>
 </body>
 </html>
