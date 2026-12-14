@@ -3,7 +3,7 @@ import { readFile } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-const root = path.join(path.dirname(fileURLToPath(import.meta.url)), 'site');
+const root = path.join(path.dirname(fileURLToPath(import.meta.url)), 'src');
 const port = Number(process.env.PORT || process.argv[2] || 4173);
 const host = process.env.HOST || '127.0.0.1';
 

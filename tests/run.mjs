@@ -18,11 +18,12 @@ import assert from 'node:assert/strict';
 import { chromium } from 'playwright-core';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const site = path.join(root, 'site');
+const site = path.join(root, 'src');
 const tmp = path.join(root, 'tests', 'tmp');
 const shots = path.join(root, 'tests', 'screenshots');
 const port = Number(process.env.TEST_PORT || 4181);
-const base = `http://127.0.0.1:${port}/`;
+const externalBase = process.env.TEST_BASE || '';
+let base = externalBase || `http://127.0.0.1:${port}/`;
 
 const MIME = {
   '.html': 'text/html; charset=utf-8',
@@ -113,7 +114,7 @@ try {
   await rm(tmp, { recursive: true, force: true });
   await mkdir(tmp, { recursive: true });
   await mkdir(shots, { recursive: true });
-  await new Promise((resolve) => server.listen(port, '127.0.0.1', resolve));
+  if (!externalBase) await new Promise((resolve) => server.listen(port, '127.0.0.1', resolve));
 
   const executablePath = findBrowser();
   assert.ok(executablePath, '找不到 Edge/Chrome，请设置 EDGE_PATH 或 CHROME_PATH');
@@ -205,5 +206,5 @@ try {
   process.exitCode = 1;
 } finally {
   if (browser) await browser.close().catch(() => {});
-  await new Promise((resolve) => server.close(resolve));
+  if (!externalBase) await new Promise((resolve) => server.close(resolve));
 }
