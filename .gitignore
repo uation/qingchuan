@@ -1,0 +1,8 @@
+node_modules/
+.npm-cache/
+tests/tmp/
+tests/screenshots/
+src/icons/*.png
+site/
+_probe/
+*.log
