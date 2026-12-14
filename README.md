@@ -5,8 +5,7 @@
 > 它不是把四个原生 App 各写一遍，而是**一个可安装的 PWA**：
 > 安卓用 Chrome 打开后“添加到主屏幕”，iPhone 用 Safari 分享 → “添加到主屏幕”，Windows / macOS 用 Edge / Chrome 安装。装好后有独立窗口和图标，本体只有几十 KB 的手写代码。
 
-**在线版**：<https://cdn.jsdelivr.net/gh/uation/qingchuan@main/src/index.html>  
-**备用入口**：<https://cdn.statically.io/gh/uation/qingchuan/main/src/index.html>  
+**在线版**：<https://uation.github.io/qingchuan/>  
 **源码**：<https://github.com/uation/qingchuan>
 
 ## 怎么用
@@ -68,7 +67,7 @@ npm test               # 可选：端到端测试（需要本机 Edge / Chrome�
 
 - 修改代码直接改 `src/` 里的三个核心文件：`index.html`、`style.css`、`app.js`。
 - 本地服务默认只监听 `127.0.0.1`；需要手机在局域网访问时用 `HOST=0.0.0.0 npm run serve`（局域网 HTTP 下 Service Worker / 安装能力受限，正式使用请放到任意 HTTPS 静态托管）。
-- 部署：把 `src/` 目录整个丢给任意静态托管（仓库当前通过 jsDelivr 直接出 GitHub 源码）；也可以 `npm run build` 复制一份到 `site/` 方便打包。
+- 部署：把 `src/` 目录整个丢给任意静态托管即可（在线版由 GitHub Pages 托管在 `uation.github.io/qingchuan/`）；也可以 `npm run build` 复制一份到 `site/` 方便打包。
 - 想升级第三方库：同时改 `index.html` 里 import map 的版本号和 `sw.js` 的 `CDN_MODULES`，否则离线预缓存会与页面引用的版本不一致。
 
 ### 目录
